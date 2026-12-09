@@ -1,0 +1,14 @@
+{
+  "name": "portable-tire-inflator-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BarGauge 2027 zero-iframe static SEO review and interactive spec matcher for cordless portable tire inflators.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
